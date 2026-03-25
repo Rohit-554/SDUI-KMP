@@ -3,6 +3,9 @@
 A Kotlin Multiplatform project (Android + iOS + Ktor server) demonstrating server-driven UI using **DivKit** for rendering and **GrowthBook** for feature flagging.
 
 ---
+## Demo
+<img width="790" height="752" alt="Screenshot 2026-03-25 at 10 48 52 PM" src="https://github.com/user-attachments/assets/88ca4cb7-9335-46e3-9afd-a590fc02f5ad" />
+
 
 ## Project Structure
 
